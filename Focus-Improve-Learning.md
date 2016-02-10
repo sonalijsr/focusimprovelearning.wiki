@@ -1,11 +1,16 @@
 ![web based school management software](https://www.expatads.com/adpics1/2016/1/Web-Based-School-Management-Software568e3b3470cba192f218.jpg)
               
 Schools need leaders with a vision for improving the school’s learning environment within well-functioning web based school management software. Web based school management software involves setting school direction and concerning students, teachers development, and allocation of material and financial resource. The effective school management software impact motivation, commitment, and student and teacher by facilitating school leadership that is both appropriate to the unique context and needs of the school community, development, and school improvement plans establishing fair and effective teacher appraisal system.
+
 Structuring classroom and schools according to school needs and ensuring the framework that supports the functions of school administration. School management software can positively contribute to school effectiveness when they are prepared and able to use extensive leadership knowledge to solve complex school based management software works easily. Leadership knowledge to solve complex school based problem, and build trust through working relationships with school staff, parents, students and the community manages school differently.
+
 With the help of school management software needs a trust flow relationship between school staffs, parents, and the community. It is important that school managers lead in a way that is appropriate to the school management software. However it is important that they be given opportunities for management support.
-School Improvement Plans:
+
+**School Improvement Plans:**
 Effective school plan designs to guide work for a school improvement plans which can provide such process because they work on the school environment and condition that are faced.  They may outline the strategic actions to achieve schools goals and objectives, improve student performance in targeted subject’s areas. Here school Erp help teachers to maintain school notes, syllabus, and time- table. The development of school plans is a collaborative process between schools professionals and council, parents, and other community, and results should be made accessible to the public as a form of accountability.
-Teacher Appraisal:
+
+**Teacher Appraisal:**
 Another function is to regulate teacher’s appraisal.  This make evaluation fair by defining role and responsibility perform by teachers. Management needs to check the quality of staffs they are appointing. They need to hold and keep discipline in the class and properly judge the students and keep extra attention to the special students. Teachers need to motivate students to keep active in extra curricular activities.
+
 It’s a best way to manage your school by using school management software. School needs to maintain discipline and manage there school and see the outcome. Parents, teachers and student can take equally part in this software at you figure tip. And can give feedback. For the improvement of school management school Erp is just one click away to manage the administration of school and colleges. Its easy to use, more flexible to any devise, handy and it’s a complete management of one’s administration system.
 
